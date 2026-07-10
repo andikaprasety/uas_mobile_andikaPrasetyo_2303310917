@@ -1,5 +1,7 @@
 # uas_mobile_andikaprasetyo_2303310917
 
+Pak mohon maaf ss saya taruk di assets Terimakasih Pak
+
 A new Flutter project.
 
 ## Getting Started
